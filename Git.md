@@ -16,7 +16,11 @@ First-time system setup: https://www.railstutorial.org/book/beginning#uid71
 
 Generate SSH key: https://help.github.com/articles/generating-ssh-keys
 
-Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-remote-s-url/
+Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-remote-s-url
+
+### Git Bash on Eclipse
+
+Install TM: http://marketplace.eclipse.org/content/tm-terminal
 
 ### How to deal with Git on NameCheap shared servers
 
