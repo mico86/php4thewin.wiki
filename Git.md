@@ -16,13 +16,12 @@ First-time system setup: https://www.railstutorial.org/book/beginning#uid71
 
 Generate SSH key: https://help.github.com/articles/generating-ssh-keys
 
+Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-remote-s-url/
+
 ### How to deal with Git on NameCheap shared servers
 
 https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
 
-### Changing a remote's URL (switch from https to SSH)
-
-https://help.github.com/articles/changing-a-remote-s-url/
 
 ### Generate and maintain SSH key for authentication (optional)
 
