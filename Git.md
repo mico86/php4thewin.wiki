@@ -14,6 +14,8 @@ Full Guide: http://git-scm.com/book/en/v2
 
 First-time system setup: https://www.railstutorial.org/book/beginning#uid71
 
+Generate SSH key: https://help.github.com/articles/generating-ssh-keys
+
 ### How to deal with Git on NameCheap shared servers
 
 https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
