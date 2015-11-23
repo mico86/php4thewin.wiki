@@ -1,15 +1,16 @@
-### Git
+### Guides
 
 CodeCademy 2 hrs course: https://www.codecademy.com/learn/learn-git
 
 Full Guide: http://git-scm.com/book/en/v2
+
+### Sys setup
 
 First-time system setup: https://www.railstutorial.org/book/beginning#uid71
 
 ### How to deal with Git on NameCheap shared servers
 
 https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
-
 
 ### Generate and maintain SSH key for authentication (used by GitHub)
 
