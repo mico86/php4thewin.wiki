@@ -1,4 +1,5 @@
-Using Git on Namecheap - what is the remote path?
-https://community.namecheap.com/forums/viewtopic.php?f=7&t=6242
+How to deal with Git on our shared servers
+
+https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
 
 
