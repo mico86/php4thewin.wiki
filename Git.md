@@ -20,6 +20,10 @@ Generate SSH key: https://help.github.com/articles/generating-ssh-keys
 
 https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
 
-### Generate and maintain SSH key for authentication
+### Changing a remote's URL (switch from https to SSH)
+
+https://help.github.com/articles/changing-a-remote-s-url/
+
+### Generate and maintain SSH key for authentication (optional)
 
 http://www.putty.org
