@@ -1,5 +1,7 @@
 ### Git
 
+CodeCademy 2 hrs course: https://www.codecademy.com/learn/learn-git
+
 Full Guide: http://git-scm.com/book/en/v2
 
 First-time system setup: https://www.railstutorial.org/book/beginning#uid71
