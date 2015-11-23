@@ -1,6 +1,8 @@
-### Git guide
+### Git
 
-http://git-scm.com/book/en/v2
+Full Guide: http://git-scm.com/book/en/v2
+
+First-time system setup: https://www.railstutorial.org/book/beginning#uid71
 
 ### How to deal with Git on NameCheap shared servers
 
