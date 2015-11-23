@@ -1,4 +1,4 @@
-![git_logo](http://git-scm.com/images/logos/downloads/Git-Logo-Black.png)
+![git_logo](http://git-scm.com/images/logos/downloads/Git-Logo-2Color.png)
 
 ### Download and installing Git
 
