@@ -1,4 +1,5 @@
 ![git_logo](http://git-scm.com/images/logos/downloads/Git-Logo-Black.png)
+
 ### Download and installing Git
 
 https://git-scm.com/download/win
