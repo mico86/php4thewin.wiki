@@ -22,6 +22,8 @@ Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-r
 
 Install TM: http://marketplace.eclipse.org/content/tm-terminal
 
+Install Gonsole: http://www.codeaffine.com/gonsole/
+
 ### How to deal with Git on NameCheap shared servers
 
 https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
