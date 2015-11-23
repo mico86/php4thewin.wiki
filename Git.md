@@ -1,3 +1,7 @@
+### Download and installing Git
+
+https://git-scm.com/download/win
+
 ### Guides
 
 CodeCademy 2 hrs course: https://www.codecademy.com/learn/learn-git
