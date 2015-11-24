@@ -18,7 +18,9 @@ Generate SSH key: https://help.github.com/articles/generating-ssh-keys
 
 Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-remote-s-url
 
-Local .gitignore file: https://help.github.com/articles/ignoring-files/
+Local .gitignore file: https://help.github.com/articles/ignoring-files
+
+To create .gitignore file use: `fsutil file createnew filename  requiredSize`
 
 ### How to deal with Git on NameCheap shared servers
 
