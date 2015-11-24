@@ -31,8 +31,8 @@ ask Help Desk to enable SSH (done)
 create remote repo (done)
 
 * alias "production"
-* url: ssh://<username>@server36.web-hosting.com:21098/home/<username>/public_html/davide.me/php4thewin
-* <username> is private ;)
+* url: ssh://"username"@server36.web-hosting.com:21098/home/"username"/public_html/davide.me/php4thewin
+* "username" is private ;)
 
 connect through SSH: https://www.namecheap.com/support/knowledgebase/article.aspx/1016/89/how-to-access-my-hosting-account-via-ssh
 
