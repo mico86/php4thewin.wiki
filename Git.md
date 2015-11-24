@@ -20,12 +20,6 @@ Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-r
 
 Local .gitignore file: https://help.github.com/articles/ignoring-files/
 
-### Git Bash on Eclipse
-
-Install TM: http://marketplace.eclipse.org/content/tm-terminal
-
-Install Gonsole: http://www.codeaffine.com/gonsole/
-
 ### How to deal with Git on NameCheap shared servers
 
 ask Help Desk to enable SSH (done)
@@ -34,7 +28,12 @@ connect through SSH: https://www.namecheap.com/support/knowledgebase/article.asp
 
 create remote repo: https://www.namecheap.com/support/knowledgebase/article.aspx/9586/89/how-to-deal-with-git-on-our-shared-servers
 
-
 ### Generate and maintain SSH key for authentication (optional)
 
 http://www.putty.org
+
+### Git Bash on Eclipse (wiser dev use [PHPStorm](www.jetbrains.com/phpstorm))
+
+Install TM: http://marketplace.eclipse.org/content/tm-terminal
+
+Install Gonsole: http://www.codeaffine.com/gonsole
