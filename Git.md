@@ -18,6 +18,8 @@ Generate SSH key: https://help.github.com/articles/generating-ssh-keys
 
 Switch repo URL from https to SSH: https://help.github.com/articles/changing-a-remote-s-url
 
+Local .gitignore file: https://help.github.com/articles/ignoring-files/
+
 ### Git Bash on Eclipse
 
 Install TM: http://marketplace.eclipse.org/content/tm-terminal
