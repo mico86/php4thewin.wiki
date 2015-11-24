@@ -4,7 +4,7 @@
 
 https://git-scm.com/download/win
 
-### Guides
+### Git Guides
 
 CodeCademy 2 hrs course: https://www.codecademy.com/learn/learn-git
 
