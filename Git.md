@@ -22,6 +22,8 @@ Local .gitignore file: https://help.github.com/articles/ignoring-files
 
 To create .gitignore file use: `fsutil file createnew filename  requiredSize`
 
+What to put into .gitignore file: https://www.gitignore.io/api/phpstorm
+
 ### How to deal with Git on NameCheap shared servers
 
 ask Help Desk to enable SSH (done)
